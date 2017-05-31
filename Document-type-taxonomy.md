@@ -7,6 +7,7 @@ Notes:
   - eg. "idtPrimary" and "idtParatext" could be applicable to the same document
 ----
 
+Document Types
 - idtPrimary = digital edition of a primary source document  (do not combine with "idtBornDigital")
   - idtPrimaryModern = modernized version of a text
 - idtBornDigital = not based on a primary source document (do not combine with "idtPrimary")
