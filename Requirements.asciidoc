@@ -36,6 +36,7 @@ DYNAMIC
 ~~~~~~~
 - texts search
 - facsimile search (tied to texts)
+- jump to line (text/facs)
 
 TESTING + DEPLOYMENT
 ~~~~~~~~~~~~~~~~~~~~
