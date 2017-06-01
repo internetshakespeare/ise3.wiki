@@ -35,7 +35,7 @@ Document Types
   - idtParatextContextual = contextual introductory material (eg "textual history", "critical survey")
   - idtParatextNotes = "level 3" notes
   - idtParatextGloss = glossary
-  - idtParatextChronology = primary a list of dates and/or times
+  - idtParatextChronology = list of dates and/or times
 - idtPublication = a facsimile "publication"
 - idtFacsimile = a facsimile "copy"
 - idtEdition = an ISE/DRE/QME edition
