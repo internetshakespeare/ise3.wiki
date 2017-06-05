@@ -16,7 +16,7 @@ Document Types
   - idtPrimaryAnthology = collection of multiple primary sources
   - idtPrimaryPlay = is dramatic prose or verse (do not combine with "idtPrimaryPoem")
   - idtPrimaryPoem = is poetry (do not apply to documents containing incidental poetry, plays that use "poetic" metric structure, or anything categorized as "idtPrimaryPlay")
-  - idtPrimaryFiction = is fiction
+  - idtPrimaryProse = is prose
 - idtAbout = describes the ISE project
   - idtAboutOrg = about the non-profit organization, teams, boards, etc
   - idtAboutLegal = copyright, privacy policy, etc
