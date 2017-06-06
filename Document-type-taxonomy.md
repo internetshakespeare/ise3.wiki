@@ -26,9 +26,9 @@ Document Types
   - idtDocumentationHelp = for website users
   - idtDocumentationEncoding = about data encoding
   - idtDocumentationTechnical = about the ISE software platform
-- idtPerson = describes a person
-  - idtPersonHistorical = who wrote/edited source materials
-  - idtPersonContributor = who has contributed to the project
+- idtDatabase = centralised collection of items used across the site
+  - idtDatabasePersonography = 
+  - idtDatabaseBibliography =
 - idtParatext = added to the project to support a idtPrimary document (do not combine with "idtDocumentation")
   - idtParatextBibl = bibliography
   - idtParatextCharacters = list of characters
@@ -41,9 +41,11 @@ Document Types
 - idtEdition = an ISE/DRE/QME edition
 - idtWork = conceptual ideal of a text
 - idtApparatus = stand-off file used to augment another document
+ - ?? sub-types
+- idtGenerated = doesn't correspond to a TEI source file (added by code to generated documents)
 
-- idtGen = doesn't correspond to a TEI source file (added by code to generated documents)
-  - idtGenSub = subset of a document
-    - idtGenSubFacsimile = single page image of a facimile
-    - idtGenSubText = portion of a primary or paratextual document
-  - idtGenList = lists of things
+---
+
+Categories we decided against:
+- idtGenSub = subset of a document
+- idtGenList = generated list of things
