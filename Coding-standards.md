@@ -3,6 +3,11 @@ dates
  - for ISE, assuming no dates marked up in content, all in metadata
 
 # Subversion / Git etiquette
+- everyone will use develop branch in internetshakespeare/ise3 repo
+ - don't bother branching/forking for now
+- use issues for code
+- if Asana task comes up about code, turn it into github issues
+- if tasks involve work for Janelle, use Asana
 
 # File organisation
 - canonical TEI should be kept in ise3 subversion repo
@@ -89,11 +94,29 @@ else
 
 ### Ant
 
-### 
-
+### Schematron
+- should be mostly self-documenting through asserts and reports
+- should explain complicated XPath
 
 # Enforcement
 ## in Oxygen project
 - 4-space indent
 ## by Jenkins
 - documentation coverage
+
+
+
+style violations should be reported as errors, not warnings
+
+# Languages we will use
+- TEI
+- XSLT
+- Ant + Javascript
+- Schematron
+- Java strongly discouraged for now
+
+# Software we will use
+- Git
+- Subversion
+- Oxygen
+- (eXist optional)
