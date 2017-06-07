@@ -35,10 +35,10 @@ else
      another
 ```
 - SHOULD have line breaks only:
- - before path steps (`/`)
- - before filters (`[..]`)
- - after `(` or before `)`
- - after `,` or `|`, or keywords
+  - before path steps (`/`)
+  - before filters (`[..]`)
+  - after `(` or before `)`
+  - after `,` or `|`, or keywords
 - use value comparators when comparing values (lt, le, gt, ge)
 - count=0, not, exists, etc: document your choice and explain it
 - never use implicit exists#1 in an if statement
@@ -58,26 +58,26 @@ else
 - must use .xsl extension
 - use oxygen documentation elements https://www.oxygenxml.com/doc/versions/19.0/ug-editor/topics/XSLT-Stylesheet-documentation-support.html
 - templates with complicated @match values should be named. "Complicated" means
- - predicate using a function
- - three or more path steps
- - has a "union" clause
- - has an "except" other than combined with "*"
+  - predicate using a function
+  - three or more path steps
+  - has a "union" clause
+  - has an "except" other than combined with "*"
 - other templates MAY be named
 - stylesheet should have a documentation block describing
 - all top-level elements should have documentation (templates, variables, etc)
 - key name: "_to_" eg "id_to_person"
 - naming:
- - camelCased
- - named templates should use the namespace prefix of their module
- - matching
+  - camelCased
+  - named templates should use the namespace prefix of their module
+  - matching
 - xsl:apply-templates should use `mode="#current"` when possible
 - all functions must be namespaced
- - any imported module must use its own
- - matching templates in a function module must use a mode using the module namespace prefix
+  - any imported module must use its own
+  - matching templates in a function module must use a mode using the module namespace prefix
 - namespaced functions and named templates should not be mixed with non-namespaced templates in the same file
 - one-off functions (never imported) may 
 - must always have an xsl:output element
- - must use utf-8
+  - must use utf-8
 - name files used as includes with "_module" postfix
 - name files that should never be included with a "_master" postfix
 - use xsl:import for function modules
@@ -85,12 +85,13 @@ else
 - everything should be typed (@as): templates, params, variables, etc
 - shouldn't use mixed-type sequences - use XML fragments instead (in the right namespace!)
 - xslt that is applied to itself should use "_self_master" postfix in filename (eg. "foo_self_master.xsl"), and mention this behaviour in the top-level documentation
- - and are always master files!
+  - and are always master files!
 - short functions and templates are good
 - prefer xsl elements over complicated XPath
 - always use xsl text for non-whitespace in templates and functions
- - exception: attribute constructors
+  - exception: attribute constructors
 - never use attribute-value templates in a literal @xml:id attribute
+- don't use ##*## without a namespace unless you really mean it!
 
 ### Ant
 
