@@ -1,0 +1,9 @@
+- Source TEI
+  - close to how it was authored
+- Standalone
+  - include taxonomies
+  - with anchors for apparatus
+  - include apparatus data?
+- plain text, with very little meta/app data
+- XHTML5
+  - how much to include here?
