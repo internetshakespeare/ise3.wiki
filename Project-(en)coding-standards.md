@@ -5,6 +5,7 @@
   - ODD
   - XSLT
   - Schematron
+  - XQuery
 - for the web
   > We will target the latest major version of major browsers
   - XHTML5
@@ -13,7 +14,7 @@
 - Oxygen
   > We'll assume all data is edited in Oxygen so that we have a consistent platform for editor tooling
 - eXist-db (as an *optional* run-time component)
-- Node.js (but only for off-the-shelf tools)
+- Node.js (but only for off-the-shelf tools?)
 - Ant (with Javascript scripting)
 
 Notable exclusions:
@@ -28,10 +29,15 @@ Notable exclusions:
   - TEI texts (including incomplete translations from IML)
   - project-specific taxonomies
   - "database" content
+  - paratextual and "about" content (including brief platform overview)
+  - procedural guidelines (eg. "how to make an edition")
 - *Code* for handling TEI data should be kept in Git, including
   - schemas
   - XSLT
   - build scripts
+- documentation of software and encoding should be in Git
+  - "quick start" guides (mainly linking to docs generated from ODD)
+  - description of different kinds of data software expects (list of ODDs)
 - CSS and Javascript should also be kept in Git
 - generated files should be excluded from source control
   > They will generally be kept as archived artifacts within Jenkins
@@ -74,6 +80,14 @@ Notable exclusions:
   - To-do's - in GitHub issues and/or Asana
   - Platform design decisions (like this document!) - in GitHub wiki
 - Builds should fail if code documentation is missing
+- Publish documentation generated from ODD to GitHub pages
+  - and mirror it on the ISE
+- Only put "meta-documentation" (like this) on GitHub wiki
+- Otherwise, documentation should be:
+   - in ODD
+   - in code annotations
+   - in stand-alone TEI
+   - in README.md
 
 ## XSLT
 - Use [Oxygen documentation elements](https://www.oxygenxml.com/ns/doc/xsl/)
@@ -89,13 +103,14 @@ Notable exclusions:
   > Both of these should already be documented by the stylesheet-scope documentation block
 - Include `<xd:param/>` documentation for all template and function parameters
 - Include `<xd:return/>` documentation for all call-by-name templates and functions
-- Provide brief descriptions of [complicated template match patterns](#user-content-def-complicated-pattern)
+- Provide brief descriptions of [complicated template match patterns](#user-content-complicated-pattern)
 
 ## Schematron
-- should be mostly self-documenting through asserts and reports?
-- should explain complicated XPath
-
-
+- Every `schema` must have a `title`
+- Every `pattern` must have a `title`
+- `assert` text should be a "positive statement of a constraint"
+- `report` text should be a "positive statement of a found pattern or a negative statement of a constraint"
+- Explain complicated XPath with XML comments
 
 # Code style
 > *Note:* only applies to code in Git
