@@ -25,6 +25,7 @@ EASY STATIC
 - ZIP bundles of related TEI documents +/ full corpus
 - feedback -- just use mailto: link with prefilled subj/URL content
 - ilinks -- could replace with some kind of TEI ref
+- mirror of GitHub pages / wiki content
 
 MAYBE STATIC
 ~~~~~~~~~~~~
