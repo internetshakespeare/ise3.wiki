@@ -1,0 +1,21 @@
+- Lemma checker
+  - fast "does this match" check
+  - tie to HTML apparatus process doc (built from TEI in tools build?)
+  - generate a diagnostic report for all apps
+- author mode CSS tweaks?
+- HTML quick view
+  - simple-as-possible rendering that can be opened side-by-side with the TEI
+  - used for proofing without tagging
+  - be clear that this is NOT the same as it will appear on the site
+  - structural outline (eg. TOC)
+  - include statistics or links?
+- statistics / info lists
+  - list of referenced characters
+    - number of speeches / lines attributed
+  - unattributed lines / speeches
+  - more as we need them?
+  - link into HTML quick view if it makes sense
+- schema generation - extend base RNG/Schematron with local particDesc and listWit
+  - include a base Schematron rule to check that generated schemas are based on the latest version
+- new doc template generator
+  - to make sure xml-model instructions are set up properly
