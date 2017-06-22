@@ -15,7 +15,8 @@
   - unattributed lines / speeches
   - more as we need them?
   - link into HTML quick view if it makes sense
-- schema generation - extend base RNG/Schematron with local particDesc and listWit
+- schema generation
+  - extends base RNG/Schematron with local particDesc and listWit
   - include a base Schematron rule to check that generated schemas are based on the latest version
 - new doc template generator
   - to make sure xml-model instructions are set up properly
