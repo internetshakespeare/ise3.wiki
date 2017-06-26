@@ -25,22 +25,24 @@ Notable exclusions:
 
 # Source control + file organization
 - Legacy ("ISE-2") data and translation code should be kept in the old Subversion repo
-- *Data* should be kept in Subversion, including
-  - TEI texts (including incomplete translations from IML)
-  - project-specific taxonomies
+- documentation goes with what it's documenting
+  - document inline when possible
+  - use README.md when not
+- Code for running schema checks and building the website (or archives, etc) goes in git
+  - but using schemas from Subversion! (see below)
+- Website code (JS, CSS) also goes in git
+- Everything else is kept in the new Subversion repo, including
+  - ODDs and Schematron
+  - taxonomies
+  - texts (including incomplete translations from IML)
+  - paratext (aka "introductory and supplementary materials")
   - "database" content
-  - paratextual and "about" content (including brief platform overview)
+  - "about" content
   - procedural guidelines (eg. "how to make an edition")
-- *Code* for handling TEI data should be kept in Git, including
-  - schemas
-  - XSLT
-  - build scripts
-- documentation of software and encoding should be in Git
-  - "quick start" guides (mainly linking to docs generated from ODD)
-  - description of different kinds of data software expects (list of ODDs)
-- CSS and Javascript should also be kept in Git
-- generated files should be excluded from source control
-  > They will generally be kept as archived artifacts within Jenkins
+  - generated schemas (RNG, Schematron)
+  - code for building schemas
+- other than schemas, generated files should generally be excluded from source control
+  > We can generate them as needed, or fetch pre-built artifacts from Jenkins
 
 ## Git etiquette
 - Always commit your own changes under your own name
